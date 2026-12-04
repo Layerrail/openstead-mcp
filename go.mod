@@ -3,7 +3,7 @@ module github.com/Layerrail/openstead-mcp
 go 1.27.0
 
 require (
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	github.com/zalando/go-keyring v0.2.8
 )
 
